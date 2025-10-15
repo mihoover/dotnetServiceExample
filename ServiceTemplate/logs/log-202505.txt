@@ -1,0 +1,20 @@
+2025-05-05 11:01:05.810 -06:00 [INF] [Microsoft.Hosting.Lifetime] Now listening on: https://localhost:7218
+2025-05-05 11:01:05.829 -06:00 [INF] [Microsoft.Hosting.Lifetime] Now listening on: http://localhost:5255
+2025-05-05 11:01:05.833 -06:00 [INF] [Microsoft.AspNetCore.Mvc.Infrastructure.DefaultActionDescriptorCollectionProvider] No action descriptors found. This may indicate an incorrectly configured application or missing application parts. To learn more, visit https://aka.ms/aspnet/mvc/app-parts
+2025-05-05 11:01:05.886 -06:00 [INF] [Microsoft.Hosting.Lifetime] Application started. Press Ctrl+C to shut down.
+2025-05-05 11:01:05.888 -06:00 [INF] [Microsoft.Hosting.Lifetime] Hosting environment: Development
+2025-05-05 11:01:05.888 -06:00 [INF] [Microsoft.Hosting.Lifetime] Content root path: C:\Users\Matt\source\repos\ServiceTemplate\ServiceTemplate
+2025-05-05 11:17:52.475 -06:00 [INF] [Microsoft.Hosting.Lifetime] Now listening on: https://localhost:7218
+2025-05-05 11:17:52.492 -06:00 [INF] [Microsoft.Hosting.Lifetime] Now listening on: http://localhost:5255
+2025-05-05 11:17:52.496 -06:00 [INF] [Microsoft.AspNetCore.Mvc.Infrastructure.DefaultActionDescriptorCollectionProvider] No action descriptors found. This may indicate an incorrectly configured application or missing application parts. To learn more, visit https://aka.ms/aspnet/mvc/app-parts
+2025-05-05 11:17:52.546 -06:00 [INF] [Microsoft.Hosting.Lifetime] Application started. Press Ctrl+C to shut down.
+2025-05-05 11:17:52.547 -06:00 [INF] [Microsoft.Hosting.Lifetime] Hosting environment: Development
+2025-05-05 11:17:52.548 -06:00 [INF] [Microsoft.Hosting.Lifetime] Content root path: C:\Users\Matt\source\repos\ServiceTemplate\ServiceTemplate
+2025-05-05 11:18:00.334 -06:00 [INF] [Microsoft.AspNetCore.Hosting.Diagnostics] Request starting HTTP/1.1 GET http://localhost:5255/api/weather/forecast - null null
+2025-05-05 11:18:00.355 -06:00 [INF] [Microsoft.AspNetCore.Hosting.Diagnostics] Request finished HTTP/1.1 GET http://localhost:5255/api/weather/forecast - 307 0 null 22.9481ms
+2025-05-05 11:18:00.378 -06:00 [INF] [Microsoft.AspNetCore.Hosting.Diagnostics] Request starting HTTP/1.1 GET https://localhost:7218/api/weather/forecast - null null
+2025-05-05 11:18:00.384 -06:00 [INF] [Microsoft.AspNetCore.Routing.EndpointMiddleware] Executing endpoint 'HTTP: GET api/weather/forecast => Forcast'
+2025-05-05 11:18:00.400 -06:00 [INF] [Microsoft.AspNetCore.Http.Result.OkObjectResult] Setting HTTP status code 200.
+2025-05-05 11:18:00.404 -06:00 [INF] [Microsoft.AspNetCore.Http.Result.OkObjectResult] Writing value of type 'List`1' as Json.
+2025-05-05 11:18:00.408 -06:00 [INF] [Microsoft.AspNetCore.Routing.EndpointMiddleware] Executed endpoint 'HTTP: GET api/weather/forecast => Forcast'
+2025-05-05 11:18:00.409 -06:00 [INF] [Microsoft.AspNetCore.Hosting.Diagnostics] Request finished HTTP/1.1 GET https://localhost:7218/api/weather/forecast - 200 null application/json; charset=utf-8 31.0964ms
